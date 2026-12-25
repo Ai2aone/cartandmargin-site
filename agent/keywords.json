@@ -1,0 +1,272 @@
+[
+  {
+    "id": "CAM-01",
+    "keyword": "shopify vs etsy fees breakdown for handmade sellers 2026",
+    "pillar": "Pillar 1: Shopify & Etsy Fee Math",
+    "intent": "Comparison",
+    "monetization_hook": "Shopify Free Trial Affiliate",
+    "slug": "shopify-vs-etsy-fees-breakdown-handmade-sellers",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-02",
+    "keyword": "gumroad vs lemon squeezy vs payhip fees for digital products",
+    "pillar": "Pillar 3: Digital Products & Creator Funnels",
+    "intent": "Comparison",
+    "monetization_hook": "Payhip / Lemon Squeezy Affiliate",
+    "slug": "gumroad-vs-lemon-squeezy-vs-payhip-fees",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-03",
+    "keyword": "printful vs printify profit margin comparison on t shirts",
+    "pillar": "Pillar 2: Print-on-Demand & Fulfillment",
+    "intent": "Comparison",
+    "monetization_hook": "Printify / Printful Affiliate",
+    "slug": "printful-vs-printify-profit-margin-tshirts",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-04",
+    "keyword": "best free email marketing tools for small shopify stores",
+    "pillar": "Pillar 3: Digital Products & Creator Funnels",
+    "intent": "Commercial",
+    "monetization_hook": "MailerLite / Klaviyo / Brevo Affiliate",
+    "slug": "best-free-email-marketing-tools-small-shopify-stores",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-05",
+    "keyword": "how to calculate true net profit margin on etsy after offsite ads",
+    "pillar": "Pillar 1: Shopify & Etsy Fee Math",
+    "intent": "Guide",
+    "monetization_hook": "Profit Calculator Sheet + eRank Affiliate",
+    "slug": "calculate-true-net-profit-margin-etsy-offsite-ads",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-06",
+    "keyword": "gelato vs printify shipping times and cost for wall art",
+    "pillar": "Pillar 2: Print-on-Demand & Fulfillment",
+    "intent": "Comparison",
+    "monetization_hook": "Gelato / Printify Affiliate",
+    "slug": "gelato-vs-printify-shipping-cost-wall-art",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-07",
+    "keyword": "best thermal shipping label printer for small etsy sellers",
+    "pillar": "Pillar 2: Print-on-Demand & Fulfillment",
+    "intent": "Commercial",
+    "monetization_hook": "Rollo / Munbyn Amazon Affiliate",
+    "slug": "best-thermal-shipping-label-printer-etsy-sellers",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-08",
+    "keyword": "stan store vs beacons vs payhip for selling templates",
+    "pillar": "Pillar 3: Digital Products & Creator Funnels",
+    "intent": "Comparison",
+    "monetization_hook": "Payhip / Kit Affiliate",
+    "slug": "stan-store-vs-beacons-vs-payhip-selling-templates",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-09",
+    "keyword": "shopify basic vs starter plan when to upgrade math",
+    "pillar": "Pillar 1: Shopify & Etsy Fee Math",
+    "intent": "Comparison",
+    "monetization_hook": "Shopify Affiliate",
+    "slug": "shopify-basic-vs-starter-plan-upgrade-math",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-10",
+    "keyword": "pirate ship vs shopify shipping rates for under 1 lb packages",
+    "pillar": "Pillar 2: Print-on-Demand & Fulfillment",
+    "intent": "Comparison",
+    "monetization_hook": "Shipping Scale + Labels Affiliate",
+    "slug": "pirate-ship-vs-shopify-shipping-rates-under-1lb",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-11",
+    "keyword": "how to automate digital product delivery from stripe without gumroad",
+    "pillar": "Pillar 3: Digital Products & Creator Funnels",
+    "intent": "How-To",
+    "monetization_hook": "Make / Stripe / Payhip Affiliate",
+    "slug": "automate-digital-product-delivery-stripe-without-gumroad",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-12",
+    "keyword": "erank vs everbee vs alura best etsy seo tool on a budget",
+    "pillar": "Pillar 1: Shopify & Etsy Fee Math",
+    "intent": "Comparison",
+    "monetization_hook": "EverBee / Alura Affiliate",
+    "slug": "erank-vs-everbee-vs-alura-etsy-seo-tool",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-13",
+    "keyword": "best print on demand suppliers for embroidered hoodies in us",
+    "pillar": "Pillar 2: Print-on-Demand & Fulfillment",
+    "intent": "Commercial",
+    "monetization_hook": "Printful / Apliiq Affiliate",
+    "slug": "best-pod-suppliers-embroidered-hoodies-us",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-14",
+    "keyword": "kit convertkit vs mailerlite for selling notion templates",
+    "pillar": "Pillar 3: Digital Products & Creator Funnels",
+    "intent": "Comparison",
+    "monetization_hook": "Kit / MailerLite Affiliate",
+    "slug": "kit-vs-mailerlite-selling-notion-templates",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-15",
+    "keyword": "hidden shopify app costs that kill small store profit margins",
+    "pillar": "Pillar 1: Shopify & Etsy Fee Math",
+    "intent": "Guide",
+    "monetization_hook": "Lean Shopify App Stack Affiliate",
+    "slug": "hidden-shopify-app-costs-kill-profit-margins",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-16",
+    "keyword": "how to set up abandoned cart emails on shopify for free",
+    "pillar": "Pillar 3: Digital Products & Creator Funnels",
+    "intent": "How-To",
+    "monetization_hook": "Klaviyo / Brevo Affiliate",
+    "slug": "abandoned-cart-emails-shopify-for-free",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-17",
+    "keyword": "best eco friendly poly mailers and packaging for small brands",
+    "pillar": "Pillar 2: Print-on-Demand & Fulfillment",
+    "intent": "Commercial",
+    "monetization_hook": "Noissue / Amazon Packaging Affiliate",
+    "slug": "best-eco-friendly-poly-mailers-small-brands",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-18",
+    "keyword": "woocommerce vs shopify total 12 month cost for solo sellers",
+    "pillar": "Pillar 1: Shopify & Etsy Fee Math",
+    "intent": "Comparison",
+    "monetization_hook": "Hostinger / Shopify Affiliate",
+    "slug": "woocommerce-vs-shopify-12-month-cost-solo-sellers",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-19",
+    "keyword": "how to price digital downloads on etsy for maximum profit",
+    "pillar": "Pillar 3: Digital Products & Creator Funnels",
+    "intent": "Guide",
+    "monetization_hook": "Pricing Sheet + Alura Affiliate",
+    "slug": "price-digital-downloads-etsy-maximum-profit",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-20",
+    "keyword": "best product photography light box under 60 for jewelry sellers",
+    "pillar": "Pillar 2: Print-on-Demand & Fulfillment",
+    "intent": "Commercial",
+    "monetization_hook": "Amazon Lightbox Affiliate",
+    "slug": "best-product-photography-lightbox-under-60-jewelry",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-21",
+    "keyword": "stripe vs paypal merchant fees for international creator sales",
+    "pillar": "Pillar 1: Shopify & Etsy Fee Math",
+    "intent": "Comparison",
+    "monetization_hook": "Wise Business / Paddle Affiliate",
+    "slug": "stripe-vs-paypal-merchant-fees-international-creators",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-22",
+    "keyword": "how to sync etsy inventory with shopify automatically",
+    "pillar": "Pillar 1: Shopify & Etsy Fee Math",
+    "intent": "How-To",
+    "monetization_hook": "Shuttle / CedCommerce Affiliate",
+    "slug": "sync-etsy-inventory-with-shopify-automatically",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-23",
+    "keyword": "best print on demand ceramic mug suppliers with lowest breakage",
+    "pillar": "Pillar 2: Print-on-Demand & Fulfillment",
+    "intent": "Commercial",
+    "monetization_hook": "Printify / Gelato Affiliate",
+    "slug": "best-pod-ceramic-mug-suppliers-lowest-breakage",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-24",
+    "keyword": "podia vs teachable vs gumroad for mini courses under 50 dollars",
+    "pillar": "Pillar 3: Digital Products & Creator Funnels",
+    "intent": "Comparison",
+    "monetization_hook": "Podia / Payhip Affiliate",
+    "slug": "podia-vs-teachable-vs-gumroad-mini-courses",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-25",
+    "keyword": "how to reduce return rates on print on demand apparel stores",
+    "pillar": "Pillar 2: Print-on-Demand & Fulfillment",
+    "intent": "Guide",
+    "monetization_hook": "Size Chart App + Printful Affiliate",
+    "slug": "reduce-return-rates-print-on-demand-apparel",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-26",
+    "keyword": "best free mockup generators for etsy digital prints and shirts",
+    "pillar": "Pillar 3: Digital Products & Creator Funnels",
+    "intent": "Commercial",
+    "monetization_hook": "Placeit / Canva Affiliate",
+    "slug": "best-free-mockup-generators-etsy-digital-prints",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-27",
+    "keyword": "shopify payments vs third party gateways fee penalty explained",
+    "pillar": "Pillar 1: Shopify & Etsy Fee Math",
+    "intent": "Guide",
+    "monetization_hook": "Shopify Affiliate",
+    "slug": "shopify-payments-vs-third-party-gateways-fee",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-28",
+    "keyword": "how to launch a 0 dollar digital product store in one weekend",
+    "pillar": "Pillar 3: Digital Products & Creator Funnels",
+    "intent": "Blueprint",
+    "monetization_hook": "Payhip + MailerLite Stack",
+    "slug": "launch-zero-dollar-digital-product-store-weekend",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-29",
+    "keyword": "best barcode and inventory tracker apps for home based sellers",
+    "pillar": "Pillar 2: Print-on-Demand & Fulfillment",
+    "intent": "Commercial",
+    "monetization_hook": "Sortly / Katana Affiliate",
+    "slug": "best-inventory-tracker-apps-home-based-sellers",
+    "status": "Queued"
+  },
+  {
+    "id": "CAM-30",
+    "keyword": "complete small ecommerce launch checklist from sku to first sale",
+    "pillar": "Pillar 1: Shopify & Etsy Fee Math",
+    "intent": "Checklist",
+    "monetization_hook": "Shopify + Profit Sheet Bundle",
+    "slug": "small-ecommerce-launch-checklist-sku-to-first-sale",
+    "status": "Queued"
+  }
+]
