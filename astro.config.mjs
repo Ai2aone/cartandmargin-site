@@ -5,6 +5,9 @@ export default defineConfig({
   site: 'https://cartandmargin-site.airaone4329.workers.dev',
   integrations: [sitemap()],
   markdown: {
-    shikiConfig: { theme: 'github-dark', wrap: true },
+    shikiConfig: {
+      theme: 'github-dark',
+      wrap: true,
+    },
   },
 });
