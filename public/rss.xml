@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>CartAndMargin</title>
+    <link>https://cartandmargin-site.airaone4329.workers.dev</link>
+    <description>E-Commerce, Print-on-Demand &amp; Digital Creator Store Operations for US/UK/Canada sellers</description>
+    <language>en-us</language>
+    <atom:link href="https://cartandmargin-site.airaone4329.workers.dev/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Shopify vs Etsy Fees Breakdown for Handmade Sellers (2026)</title>
+      <link>https://cartandmargin-site.airaone4329.workers.dev/blog/shopify-vs-etsy-fees-breakdown-handmade-sellers</link>
+      <guid isPermaLink="true">https://cartandmargin-site.airaone4329.workers.dev/blog/shopify-vs-etsy-fees-breakdown-handmade-sellers</guid>
+      <description>Compare exact 2026 Shopify vs Etsy fees for handmade sellers. Discover transaction, listing, payment, and offsite ad costs to maximize profit.</description>
+      <pubDate>Sat, 26 Dec 2026 05:07:58 +0000</pubDate>
+      <enclosure url="https://cartandmargin-site.airaone4329.workers.dev/images/shopify-vs-etsy-fees-breakdown-handmade-sellers-cover.svg" type="image/svg+xml" />
+    </item>
+  </channel>
+</rss>
