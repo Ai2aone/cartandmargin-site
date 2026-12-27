@@ -268,5 +268,50 @@
     "monetization_hook": "Shopify + Profit Sheet Bundle",
     "slug": "small-ecommerce-launch-checklist-sku-to-first-sale",
     "status": "Queued"
+  },
+  {
+    "id": "KW-31",
+    "keyword": "printful growth plan vs printify premium subscription fee math 2026",
+    "pillar": "Print-on-Demand Store Operations",
+    "intent": "Commercial",
+    "monetization_hook": "Printify vs Printful Margin Comparison Tool",
+    "slug": "printful-growth-vs-printify-premium-subscription-math",
+    "status": "Queued"
+  },
+  {
+    "id": "KW-32",
+    "keyword": "how to price low value digital products to survive fixed payment gateway fees",
+    "pillar": "Digital Creator Store Operations",
+    "intent": "Informational",
+    "monetization_hook": "Digital Product Profit Margin Calculator",
+    "slug": "pricing-low-value-digital-products-fixed-fees",
+    "status": "Queued"
+  },
+  {
+    "id": "KW-33",
+    "keyword": "shopify basic vs grow plan fee threshold calculator for scaling stores",
+    "pillar": "E-Commerce Platform Economics",
+    "intent": "Commercial",
+    "monetization_hook": "Shopify Fee vs Profit Model Analyzer",
+    "slug": "shopify-basic-vs-grow-plan-threshold-calculator",
+    "status": "Queued"
+  },
+  {
+    "id": "KW-34",
+    "keyword": "how to calculate true net margin on etsy including shipping transaction cuts",
+    "pillar": "Etsy & Marketplace Operations",
+    "intent": "Informational",
+    "monetization_hook": "Etsy Fee Calculator",
+    "slug": "calculate-true-net-margin-etsy-shipping-cuts",
+    "status": "Queued"
+  },
+  {
+    "id": "KW-35",
+    "keyword": "hybrid pod strategy start printify migrate to printful profit analysis",
+    "pillar": "Print-on-Demand Store Operations",
+    "intent": "Commercial",
+    "monetization_hook": "POD Profit Estimator",
+    "slug": "hybrid-pod-strategy-printify-to-printful-analysis",
+    "status": "Queued"
   }
 ]
